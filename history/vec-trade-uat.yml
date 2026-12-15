@@ -1,7 +1,7 @@
 url: https://uat.vectrade.io
-status: up
-code: 200
-responseTime: 840
-lastUpdated: 2026-12-14T10:20:40.684Z
+status: down
+code: 525
+responseTime: 463
+lastUpdated: 2026-12-15T16:19:04.335Z
 startTime: 2026-05-19T09:55:33.254Z
 generator: Upptime <https://github.com/upptime/upptime>
